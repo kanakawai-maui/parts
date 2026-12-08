@@ -3,7 +3,7 @@ services:
     name: maui-hardware-parts
     runtime: static
     buildCommand: echo "Deploying prebuilt static site"
-    staticPublishPath: build
+    staticPublishPath: docs
     headers:
       - path: /*
         name: X-Content-Type-Options
