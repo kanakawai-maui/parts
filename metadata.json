@@ -1,0 +1,6 @@
+{
+  "name": "Maui Hardware & Parts Supply",
+  "description": "On-island replacement resort and condo hardware parts in the Wailuku area, Maui. Custom parts matching, prototyped in PLA and printed in aircraft-grade ASA, PETG, and TPU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
